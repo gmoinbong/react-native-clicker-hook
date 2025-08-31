@@ -1,0 +1,41 @@
+{
+  "name": "react-native-clicker-hook",
+  "version": "1.0.0",
+  "description": "A lightweight React Native hook for handling multi-touch clicker functionality with gesture detection",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react-native",
+    "clicker",
+    "hook",
+    "gesture",
+    "multi-touch",
+    "typescript"
+  ],
+  "author": "gmoinbong",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-native": ">=0.60.0",
+    "react-native-gesture-handler": ">=2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gmo-clicker/react-native-clicker-hook.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gmo-clicker/react-native-clicker-hook/issues"
+  },
+  "homepage": "https://github.com/gmo-clicker/react-native-clicker-hook#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}

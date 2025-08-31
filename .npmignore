@@ -1,0 +1,33 @@
+# Source files
+src/
+
+# Development files
+.git/
+.gitignore
+.npmignore
+README.md
+tsconfig.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test files
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+test/
+tests/
+
+# Build tools
+webpack.config.js
+rollup.config.js
+babel.config.js
